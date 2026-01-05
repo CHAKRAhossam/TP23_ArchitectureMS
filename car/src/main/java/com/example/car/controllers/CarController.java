@@ -10,12 +10,21 @@ import org.springframework.web.bind.annotation.RestController;
 
 import java.util.List;
 
+/**
+ * REST Controller for Car microservice
+ * Provides endpoints for vehicle data with client integration
+ * @author CHAKRA Hossam
+ */
 @RestController
 @RequestMapping("api/car")
 public class CarController {
     @Autowired
     private CarService carService;
 
+    /**
+     * Retrieves all cars with associated client info
+     * @return List of CarResponse DTOs
+     */
     @GetMapping
     public List<CarResponse> findAll() {
         return carService.findAll();

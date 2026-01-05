@@ -8,8 +8,12 @@ import org.springframework.cloud.gateway.discovery.DiscoveryClientRouteDefinitio
 import org.springframework.cloud.gateway.discovery.DiscoveryLocatorProperties;
 import org.springframework.context.annotation.Bean;
 
-
-
+/**
+ * Spring Cloud Gateway Application
+ * Acts as API Gateway for routing requests to microservices
+ * Supports dynamic route discovery via Eureka
+ * @author CHAKRA Hossam
+ */
 @SpringBootApplication
 @EnableDiscoveryClient
 public class GatewayApplication {
